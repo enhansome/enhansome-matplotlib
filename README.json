@@ -19,7 +19,7 @@
             "open_issues": 16,
             "owner": "matplotlib",
             "repo": "cheatsheets",
-            "stars": 7757,
+            "stars": 7756,
             "topics": [
               "cheatsheet",
               "matplotlib",
@@ -50,7 +50,7 @@
             "open_issues": 20,
             "owner": "rougier",
             "repo": "scientific-visualization-book",
-            "stars": 11738,
+            "stars": 11741,
             "topics": [
               "book",
               "dataviz",
@@ -128,7 +128,7 @@
             "open_issues": 1,
             "owner": "stefmolin",
             "repo": "python-data-viz-workshop",
-            "stars": 285,
+            "stars": 284,
             "topics": [
               "bokeh",
               "chord-diagram",
@@ -363,11 +363,11 @@
                 "id": 1385122,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-28T17:42:32Z",
-                "open_issues": 1468,
+                "last_commit": "2026-11-30T10:25:04Z",
+                "open_issues": 1471,
                 "owner": "matplotlib",
                 "repo": "matplotlib",
-                "stars": 23549,
+                "stars": 23559,
                 "topics": [
                   "data-science",
                   "data-visualization",
@@ -641,7 +641,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T13:01:20.980Z",
+    "last_updated": "2026-11-30T14:59:15.760Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of various Matplotlib resources ",
