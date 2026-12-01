@@ -50,7 +50,7 @@
             "open_issues": 20,
             "owner": "rougier",
             "repo": "scientific-visualization-book",
-            "stars": 11741,
+            "stars": 11742,
             "topics": [
               "book",
               "dataviz",
@@ -282,7 +282,7 @@
             "open_issues": 0,
             "owner": "sonofacorner",
             "repo": "soc-viz-of-the-week",
-            "stars": 141,
+            "stars": 140,
             "topics": []
           },
           "first_seen": "2026-08-28T16:24:19.853Z"
@@ -363,11 +363,11 @@
                 "id": 1385122,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-30T10:25:04Z",
-                "open_issues": 1471,
+                "last_commit": "2026-12-01T20:34:28Z",
+                "open_issues": 1469,
                 "owner": "matplotlib",
                 "repo": "matplotlib",
-                "stars": 23559,
+                "stars": 23575,
                 "topics": [
                   "data-science",
                   "data-visualization",
@@ -641,7 +641,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T14:59:15.760Z",
+    "last_updated": "2026-12-01T22:20:06.961Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of various Matplotlib resources ",
